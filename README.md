@@ -1,5 +1,6 @@
-### EX5 Information Retrieval Using Boolean Model in Python
-### DATE: 
+### EX-5 :Information Retrieval Using Boolean Model in Python
+### NAME: ASWIKA B
+### REG NO: 212224220013
 ### AIM: To implement Information Retrieval Using Boolean Model in Python.
 ### Description:
 <div align = "justify">
@@ -89,5 +90,14 @@ if __name__ == "__main__":
 
 
 ### Output:
+### OR:
+<img width="1036" height="242" alt="image" src="https://github.com/user-attachments/assets/415384ca-bf2f-44d7-9337-fa908a967051" />
+
+### AND:
+<img width="1046" height="252" alt="image" src="https://github.com/user-attachments/assets/b9a06cb0-5d60-4aa0-be90-e30b8c77e9a2" />
+
+### NOT:
+<img width="1032" height="248" alt="image" src="https://github.com/user-attachments/assets/8b9c8c4d-0874-4b72-a8a8-d462b2213b9e" />
 
 ### Result:
+Implementation of Information Retrieval Using Boolean Model in Python is successfully completed.
